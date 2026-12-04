@@ -6,7 +6,7 @@ vBook extensions by Linnea / tieu y tien.
 
 | Extension | Version | Install in vBook (paste this link) |
 |---|---|---|
-| 69shu (69shuba.com) | v15 | https://raw.githubusercontent.com/thienlinhthuongthan-creator/ext-vbook/main/69shu/69shu-vbook-v15.zip |
+| 69shu (69shuba.com) | v16 | https://raw.githubusercontent.com/thienlinhthuongthan-creator/ext-vbook/main/69shu/69shu-vbook-v16.zip |
 | SangTacViet (sangtacviet.com) | v13 | https://raw.githubusercontent.com/thienlinhthuongthan-creator/ext-vbook/main/sangtacviet/sangtacviet-vbook-v13.zip |
 | Cà Chua (fanqienovel.com) | v2 | https://raw.githubusercontent.com/thienlinhthuongthan-creator/ext-vbook/main/fanqie/fanqie-vbook-v2.zip |
 

@@ -11,10 +11,16 @@ Ext đọc truyện cho app vBook, nguồn 69书吧.
 - **Thể loại**: 12 thể loại (Huyền huyễn, Tu chân, Ngôn tình, Đô thị, Xuyên qua, Thanh xuân học đường...)
 
 ## Cài vào vBook (điện thoại chị)
-1. Tải file `69shu-vbook-v15.zip` về điện thoại
+1. Tải file `69shu-vbook-v16.zip` về điện thoại
 2. Mở app vBook → `︙` → **Phần mở rộng** → **Nhập phần mở rộng**
 3. Chọn file zip vừa tải → cài xong sẽ thấy nguồn **69书吧**
 4. Vào nguồn, gõ tên truyện tiếng Trung để tìm, hoặc dán link truyện dạng `https://www.69shuba.com/book/43484.htm`
+
+## v16 sửa gì (4/12/2026)
+- **Tất cả tab kéo xuống cuối đều load thêm:** trước đây các tab trang chủ bỏ qua số trang và luôn báo hết danh sách nên chỉ hiện trang đầu. Nay 5 tab dạng `.htm` (最近更新, 全部小说, 完本小说, 排行 - 月点击, 排行 - 总推荐) tự chuyển `_1.htm` → `_2.htm` → `_3.htm`...; đã kiểm chứng live trang 2 của từng tab có khoảng 50 truyện và tiêu đề đầu trang khác trang 1.
+- **女生小说 / 男生小说 cũng load thêm khi kéo xuống:** kiểm chứng live cho thấy hai trang này là một danh sách duy nhất khoảng 100 / 87 truyện, không có trang 2 thật (`/female/2/`, `/male/2/` đều 404; `?page=2` trả lại nguyên danh sách cũ). Ext chia sẵn danh sách thành từng đợt 30 truyện để kéo tới cuối là hiện đợt tiếp theo, không gọi link trang 2 không tồn tại.
+- **24 tab thể loại giữ phân trang `_N.htm`** như trước; đã rà lại và test trang 2 của tab đại diện 玄幻魔法·连载.
+- Test local 54/54 pass (10 + 9 + 22 + 13). Bản này đã up GitHub trong catalog tổng; vẫn chờ kiểm chứng trên điện thoại thật của chị.
 
 ## v15 sửa gì (25/11/2026 07:04)
 - **Đổi tên ext thành 69shu** (trước là 69书吧) và **xoá hẳn phần mô tả** tiếng Việt về Cloudflare theo ý chị.
